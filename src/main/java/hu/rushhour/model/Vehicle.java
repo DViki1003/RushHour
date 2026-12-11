@@ -11,8 +11,8 @@ public final class Vehicle {
     private final Orientation orientation;
 
     public Vehicle(String id, Position topLeft, int length, Orientation orientation) {
-        if (length < 1) {
-            throw new IllegalArgumentException("A jármű hossza legalább 1 kell legyen.");
+        if (length < 2) {
+            throw new IllegalArgumentException("A jármű hossza legalább 2 kell legyen.");
         }
         this.id = Objects.requireNonNull(id);
         this.topLeft = Objects.requireNonNull(topLeft);
